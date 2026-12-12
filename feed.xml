@@ -1,24 +1,15 @@
----
-layout: null
----
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
   <channel>
-    <title>{{ site.title | xml_escape }}</title>
-    <description>{{ site.description | xml_escape }}</description>
-    <link>{{ '' | absolute_url }}</link>
-    <atom:link href="{{ 'feed.xml' | absolute_url }}" rel="self" type="application/rss+xml" />
-    {% for post in site.posts limit:20 %}
-      <item>
-        <title>{{ post.title | xml_escape }}</title>
-        <description>
-          {% if post.subtitle %}{{ post.subtitle | xml_escape }} - {% endif %}
-          {{ post.content | strip_html | xml_escape | truncatewords: 50 }}
-        </description>
-        <pubDate>{{ post.date | date: "%a, %d %b %Y %H:%M:%S %z" }}</pubDate>
-        <link>{{ post.url | absolute_url }}</link>
-        <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
-      </item>
-    {% endfor %}
+    <title>Jesper Jeansson — this feed has moved</title>
+    <link>https://jjesper.com/</link>
+    <description>This feed has moved to https://jjesper.com/index.xml</description>
+    <item>
+      <title>This feed has moved to jjesper.com</title>
+      <link>https://jjesper.com/index.xml</link>
+      <guid isPermaLink="false">jjesper-com-feed-moved-2026-12-12</guid>
+      <pubDate>Fri, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>The blog moved to https://jjesper.com/ — please subscribe to https://jjesper.com/index.xml instead.</description>
+    </item>
   </channel>
 </rss>
